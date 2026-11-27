@@ -7,4 +7,6 @@ st.set_page_config(
     layout="wide"
 )
 
+st.title('DASHCOVID: Um dashboard sobre dados de Covid-19 - ano 2010')
+
 df = pd.read_csv('/content/covid.csv')
